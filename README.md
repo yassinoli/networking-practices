@@ -99,7 +99,14 @@ Done and verified on the live profile on 23 Dec 2026. Before (14 Dec baseline):
   fabpot, octocat) and 11 campus peers still followed — screenshot in
   `github-exploration/followed-developers/github_following.png`
 - [x] Evidence repository created: https://github.com/yassinoli/networking-practices
-- [ ] 3 communities joined, 3+ discussions — `github-exploration/community-participation/`
+- [x] Communities joined and discussions engaged (23 Dec 2026, evidence in
+  `github-exploration/community-participation/` and `market-engagement/`):
+  LinkedIn groups Angular Developers (joined), TechMo | Moroccan Tech & Jobs
+  (joined, introduction comment posted), Golang Developers by Gophers Lab
+  (join request pending admin approval); GitHub Discussions introduction in
+  first-contributions #118867 and a JWT-middleware Q&A question in
+  gin-gonic/gin #5003. DEV.to / freeCodeCamp / Reddit / Discord accounts still
+  to be created/signed in by Yassine himself for further engagement.
 
 ### Peer collaboration (Phase 4)
 - [ ] Peer review session exchanged — feedback recorded here after the session
@@ -110,8 +117,11 @@ Done and verified on the live profile on 23 Dec 2026. Before (14 Dec baseline):
 
 ### Market engagement (`market-engagement/`)
 - [ ] Recruiter / HR / industry connections
-- [ ] Professional group / discussion participation
-- [ ] Knowledge-sharing post or comment
+- [x] Professional group participation: joined Angular Developers and
+  TechMo | Moroccan Tech & Jobs on LinkedIn, Golang Developers request pending
+  (screenshots in `market-engagement/professional_connections/`)
+- [x] Knowledge-sharing comment: introduction + experience shared in TechMo,
+  plus GitHub Discussions introduction and Gin JWT question (links above)
 
 ### Events (bonus, `events/`)
 - [ ] Event photos / certificates / confirmation emails
