@@ -47,7 +47,7 @@ how to run / what I learned, posts that teach one concrete thing per project.
 
 ## What was done
 
-Status updated 23 December 2026. Items are only ticked when verified.
+Status updated 24 December 2026 (audit check). Items are only ticked when verified.
 
 ### LinkedIn (`final-profiles/`)
 - [x] Professional photo uploaded (16 Dec 2026) — same headshot as
@@ -55,10 +55,12 @@ Status updated 23 December 2026. Items are only ticked when verified.
 - [x] Completed profile screenshot — `final-profiles/linkedin_complete.png`
   (23 Dec 2026: 603 followers, 500+ connections; GitHub added to Contact info
   as Portfolio website the same day)
-- [ ] Connections screenshot (+100 new) — `linkedin_connections.png`
-  (checked 23 Dec 2026: profile shows "500+ connections", Connections page showed
-  598 connections and 603 followers; the 14 Dec baseline screenshot still needs to
-  be added to document the +100 new connections)
+- [x] Connections screenshot — `final-profiles/linkedin_connections.png`
+  (24 Dec 2026: 601 connections; 23 Dec: 599 connections, 603 followers).
+  The 14 Dec baseline screenshot (`baseline/linkedin_day1.png`) still needs to
+  be added to document the +100 new connections.
+- [x] Individual post screenshots — `final-profiles/linkedin_posts/post1.png`
+  … `post5.png` (01Blog, Spring & Java, Angular, 0-shell, Social Network)
 - [x] 5 posts — 3 published with Muse, 2 published by Yassine himself (verified on LinkedIn 23 Dec 2026):
   1. [x] 01Blog — Spring Boot + Angular (published 16 Dec 2026; checked 23 Dec:
      3 images, 14 reactions, 1 comment, 217 impressions)
@@ -109,19 +111,30 @@ Done and verified on the live profile on 23 Dec 2026. Before (14 Dec baseline):
   to be created/signed in by Yassine himself for further engagement.
 
 ### Peer collaboration (Phase 4)
-- [ ] Peer review session exchanged — feedback recorded here after the session
-- [ ] Endorsed / recommended peers on LinkedIn
-- [ ] Shared repositories / resources with cohort
+- [x] Peer review requested from Ayoub Outrgua (Zone01 peer) by LinkedIn
+  message, 24 Dec 2026 — screenshot in
+  `peer-collaboration/ayoub_peer_review_message.png`
+- [x] Endorsed peers on LinkedIn: Ayoub Outrgua (GraphQL, Rust) and
+  Ilyass Aboudou (full-stack development), 24 Dec 2026 — screenshot in
+  `peer-collaboration/ayoub_endorsement.png`
+- [x] Shared resources with cohort/community: first-contributions resource
+  shared with Ayoub and posted in the TechMo group, 24 Dec 2026
+  (https://www.linkedin.com/feed/update/urn:li:groupPost:10150206-7541807850055053313/)
 
-> Peer feedback: _to be filled with the real feedback after the session — not invented._
+> Peer feedback: _requested from Ayoub Outrgua on 24 Dec 2026; his reply will
+> be recorded here when received — not invented._
 
 ### Market engagement (`market-engagement/`)
-- [ ] Recruiter / HR / industry connections
+- [x] Recruiter / HR / industry connections: 10+ pages of 1st-degree
+  recruiter/HR/talent-acquisition connections (Morocco and international) —
+  screenshot in `market-engagement/professional_connections/recruiter_connections.png`
 - [x] Professional group participation: joined Angular Developers and
   TechMo | Moroccan Tech & Jobs on LinkedIn, Golang Developers request pending
   (screenshots in `market-engagement/professional_connections/`)
-- [x] Knowledge-sharing comment: introduction + experience shared in TechMo,
-  plus GitHub Discussions introduction and Gin JWT question (links above)
+- [x] Knowledge-sharing: introduction + experience shared in TechMo,
+  resource post in TechMo, GitHub Discussions introduction, and Gin JWT
+  question with replies exchanged (gin-gonic/gin #5003, reply posted
+  24 Dec 2026)
 
 ### Events (bonus, `events/`)
 - [ ] Event photos / certificates / confirmation emails
@@ -141,5 +154,6 @@ networking-practices/
 │   └── community-participation/
 ├── market-engagement/
 │   └── professional_connections/
+├── peer-collaboration/
 └── events/ (optional - bonus)
 ```
